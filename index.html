@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crisis Terminal</title>
+    
+    <!-- Favicon with cache busting -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico?v=2">
+    <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=2">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+    <!-- Grid Background -->
+    <div class="grid-background"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">
+                        <i data-lucide="shield" class="shield-icon"></i>
+                        <h1>CRISIS TERMINAL</h1>
+                    </div>
+                    <div class="status-indicator">
+                        <i data-lucide="wifi" class="wifi-icon"></i>
+                        <span>ONLINE</span>
+                    </div>
+                </div>
+                <button class="twitter-btn" id="twitterBtn">
+                    TWITTER
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="container">
+            <div class="nav-tabs">
+                <button class="nav-tab active" data-section="overview">
+                    <i data-lucide="globe"></i>
+                    <span>OVERVIEW</span>
+                </button>
+                <button class="nav-tab" data-section="terminal">
+                    <i data-lucide="zap"></i>
+                    <span>TERMINAL</span>
+                </button>
+                <button class="nav-tab" data-section="analytics">
+                    <i data-lucide="trending-up"></i>
+                    <span>ANALYTICS</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Overview Section -->
+            <section id="overview" class="content-section active">
+                <!-- Statistics Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <i data-lucide="alert-triangle"></i>
+                            <span class="stat-label">ACTIVE CRISES</span>
+                        </div>
+                        <div class="stat-value">247</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <i data-lucide="users"></i>
+                            <span class="stat-label">PEOPLE AFFECTED</span>
+                        </div>
+                        <div class="stat-value">2.8B</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <i data-lucide="globe"></i>
+                            <span class="stat-label">REGIONS MONITORED</span>
+                        </div>
+                        <div class="stat-value">195</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <i data-lucide="trending-up"></i>
+                            <span class="stat-label">TREND ANALYSIS</span>
+                        </div>
+                        <div class="stat-value">↑23%</div>
+                    </div>
+                </div>
+
+                <!-- Crisis Monitor -->
+                <div class="crisis-monitor">
+                    <h3 class="section-title">
+                        <i data-lucide="activity"></i>
+                        Real-Time Crisis Monitor
+                    </h3>
+                    <div class="crisis-list" id="crisisList">
+                        <!-- Crisis items will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Content Grid -->
+                <div class="content-grid">
+                    <!-- Global Crisis Hotspots -->
+                    <div class="hotspots-section">
+                        <h3 class="section-title">
+                            <i data-lucide="globe"></i>
+                            Global Crisis Hotspots
+                        </h3>
+                        <div class="hotspots-list" id="hotspotsList">
+                            <!-- Hotspots will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <div class="sidebar">
+                        <!-- Live Alert Feed -->
+                        <div class="alert-feed">
+                            <h4 class="sidebar-title">
+                                <i data-lucide="alert-triangle"></i>
+                                Live Alert Feed
+                            </h4>
+                            <div class="alert-list" id="alertList">
+                                <!-- Alerts will be populated by JavaScript -->
+                            </div>
+                        </div>
+
+                        <!-- System Status -->
+                        <div class="system-status">
+                            <h4 class="sidebar-title">System Status</h4>
+                            <div class="status-list" id="statusList">
+                                <!-- Status items will be populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Updates -->
+                <div class="recent-updates">
+                    <h3 class="section-title">
+                        <i data-lucide="activity"></i>
+                        Recent Crisis Updates
+                    </h3>
+                    <div class="updates-grid" id="updatesGrid">
+                        <!-- Updates will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Terminal Section -->
+            <section id="terminal" class="content-section">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <h3>CRISIS TERMINAL v2.1.0</h3>
+                        <div class="terminal-controls">
+                            <div class="control-dot"></div>
+                            <div class="control-dot"></div>
+                            <div class="control-dot"></div>
+                        </div>
+                    </div>
+                    <div class="terminal-content" id="terminalContent">
+                        <!-- Terminal output will be populated by JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Analytics Section -->
+            <section id="analytics" class="content-section">
+                <div class="analytics-dashboard">
+                    <h3 class="section-title">Crisis Analytics Dashboard</h3>
+                    <div class="analytics-grid">
+                        <div class="chart-section">
+                            <h4>Crisis Types Distribution</h4>
+                            <div class="chart-bars" id="chartBars">
+                                <!-- Chart bars will be populated by JavaScript -->
+                            </div>
+                        </div>
+                        <div class="metrics-section">
+                            <h4>Global Impact Metrics</h4>
+                            <div class="metrics-list" id="metricsList">
+                                <!-- Metrics will be populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Crisis Details Section (Dynamic) -->
+            <section id="crisis-details" class="content-section">
+                <div class="details-content" id="detailsContent">
+                    <!-- Details will be populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Hotspot Analysis Section (Dynamic) -->
+            <section id="hotspot-analysis" class="content-section">
+                <div class="analysis-content" id="analysisContent">
+                    <!-- Analysis will be populated by JavaScript -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="copyright">
+                    © 2025 Crisis Terminal. Global Crisis Monitoring System.
+                </div>
+                <div class="status">
+                    <span>Status: Operational</span>
+                    <div class="status-dot"></div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
